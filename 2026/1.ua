@@ -1,10 +1,5 @@
 ~ "aoc" ~ Day
 
-P! ← (
-  ⊜⋕⊸≠@\n # Parse
-  ⊏^°▽⍆   # Most/least common
-  /×↙3    # Calc
-)
 P!    ← /×↙3⊏^°▽⍆⊜⋕⊸≠@\n
 Part₁ ← P!⍖
 Part₂ ← P!⍏

@@ -1,6 +1,6 @@
 ~ "aoc" ~ Day
 
-P!    ← /+⍜-₁◿₆◫-⊂0^⋉"roygbv"
+P!    ← /+⍜-₁◿₆°\+^⋉"roygbv"
 Part₁ ← P!∘
 Part₂ ← P!(⍜▽⇌⊸±⍆)
 
